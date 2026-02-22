@@ -1,0 +1,11 @@
+# Dados sensíveis e arquivos de teste
+dados/*.json
+!dados/contatos.json
+!dados/config.json
+
+# Ignorar o .htaccess se desejar, mas ele é parte da segurança.
+# Neste caso, vamos manter o .htaccess.
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db

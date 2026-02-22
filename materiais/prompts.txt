@@ -1,0 +1,5 @@
+========================================================
+PROMPT INICIAL
+========================================================
+Crie um app "spa" com as linguagens nativas php, html, css e js e json;
+O objetivo básico do app é manter uma lista de telefone ex: "85988259163", "85934560982", com nome do contato respectivos. E o objetivo principal do app é enviar para o zap dos contatos uma imagem, um link e uma mensagem. A arqruitetura não vai usar banco de dados, vai usar para salvar  os dados, uma estrutura de pastas e arquivos json. Segurança dos dados: Implemente uma segurança com .htaccess na passta de dados. Sobre o envio das msgs para os contatos registrados: O envio deverá ser acionado quando o usuário clicar no botão "Enviar Resultados". Esse projeto é um ensáio para um projeto maior que vai precisar desse recurso, mas por agora, implemente somente o que foi solicitado. O app será tetado numa hospedagem compartilhada na hostinger.
